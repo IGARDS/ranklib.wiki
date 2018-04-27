@@ -1,0 +1,1 @@
+Rankability Library (aka ranklib) is a collection of datasets, testing frameworks, and community contributions to the problem of rankability.
